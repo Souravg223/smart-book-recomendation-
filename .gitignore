@@ -1,0 +1,44 @@
+﻿# ---- OS / user files -------------------------------------------------
+*.log
+*.tmp
+*.bak
+Thumbs.db
+Desktop.ini
+
+# ---- Python virtual env -------------------------------------------------
+venv/
+__pycache__/
+*.pyc
+
+# ---- Jupyter / IPython -------------------------------------------------
+.ipynb_checkpoints/
+.ipython/
+
+# ---- VS Code -----------------------------------------------------------
+.vscode/
+.vscode/**
+
+# ---- IDE / editor backups -----------------------------------------------
+*.sublime-workspace
+*.sublime-project
+*.idea/
+*.swp
+
+# ---- Personal data – never commit ---------------------------------------
+*.db
+*.sqlite
+*.sqlite3
+*.csv
+*.xlsx
+*.mp3
+*.mp4
+*.wav
+*.exe
+*.dll
+*.class
+
+# ---- Misc ---------------------------------------------------------------
+*.DS_Store
+*.pem
+*.key
+*.crt
